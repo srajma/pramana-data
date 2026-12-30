@@ -9,22 +9,23 @@ registration.
 This repository is Pramāṇa's public home on GitHub: what the database holds, how to use its API, how to cite it,
 the open data releases, and where to report errors. (The application's code is kept in a separate repository.)
 
-## In numbers (https://indike.org/pramana/about, build of 2026-11-14)
+## In numbers (https://indike.org/pramana/about, as of 2026-12-30)
 
 | | |
 |---|---|
-| Works catalogued | 205,407 |
-| Works with their text | 51,241 |
-| Passages | 18,476,537 |
-| Words (original texts) | 574,784,749 |
-| Recensions and editions | 12,298 |
-| Commentaries | 23,199 |
-| Translations (human) | 29,269 |
-| Machine translations (marked as such) | 23,895 |
-| Languages | 93 |
-| Inscriptions | 67,417 |
-| Archaeological sites | 24,952 |
-| Museum artefacts | 195,053 |
+| Works catalogued | 298,201 |
+| Works with their text | 76,973 |
+| Passages | 20,528,672 |
+| Words | 619,593,911 |
+| Recensions and editions | 14,049 |
+| Commentaries | 24,182 |
+| Translations (human) | 32,711 |
+| Machine translations (marked as such) | 40,641 |
+| Languages | 83 |
+| Archaeological sites | 26,556 |
+| Museum artefacts | 197,660 |
+
+Related on [indike.org](https://indike.org/): [Anumāna](https://anumana.indike.org/) (Bayesian chronology model of ancient Indian texts and archaeological strata) and [Xatra](https://xatra.indike.org/) (interactive historical maps of India).
 
 ## What to try
 
